@@ -42,10 +42,11 @@ I'm an IT student interested in software development, technology, and creating t
 
 ### 🚀 What I'm Exploring
 
-- Writing better, cleaner and more efficient code.
-- Building full-stack applications.
-- Understanding backend architecture and database design.
-- Turning ideas into functional products.
+- 🔍 **Beyond the Interface** — Understanding what happens behind every click, request and database query.
+- 🏗️ **Building Real Products** — Developing applications that solve actual problems, not just tutorial exercises.
+- ⚙️ **Under the Hood** — Exploring APIs, backend architecture, database design and system workflows.
+- 🧪 **Breaking to Understand** — Experimenting, debugging and learning why things fail before figuring out how to fix them.
+- 🤖 **What's Next** — Exploring AI-powered applications and ways to make software smarter and more useful.
 
 ---
 
