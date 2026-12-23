@@ -1,64 +1,60 @@
 # Hey, I'm Divyanand 👋
 
-### Curious by nature. Developer by practice.
+### I like understanding how things work — then building them myself.
 
-I'm an IT student who enjoys building things, exploring how technology works, and turning ideas into practical solutions.
+I'm an IT student interested in software development, technology, and creating things that solve real problems. I enjoy experimenting, exploring new tools, and learning through hands-on projects.
 
-- 💻 Interested in Software Development and Web Technologies.
-- 🛠️ Learning Java and strengthening my programming fundamentals.
-- 🚀 Enjoy building projects, experimenting, and solving real-world problems.
-- 🧠 Always curious about what's happening behind the code.
-- 🎯 Focused on becoming a better developer through consistent practice.
+- 🔭 Building web applications and exploring software development.
+- 💻 Working with Java, JavaScript, TypeScript and modern web technologies.
+- ⚙️ Interested in backend systems, databases and application development.
+- 🧩 I enjoy debugging, experimenting and figuring out what's happening behind the scenes.
+- 🌱 Always learning something new and putting it into practice.
 
 ---
 
-### 🛠️ Tech Stack
+### ⚡ Tech Stack
 
 **Languages**
 
-![Java](https://skillicons.dev/icons?i=java) ![JavaScript](https://skillicons.dev/icons?i=javascript) ![TypeScript](https://skillicons.dev/icons?i=typescript)
+![Java](https://skillicons.dev/icons?i=java,javascript,typescript)
 
-**Frontend Development**
+**Frontend**
 
-![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css) ![React](https://skillicons.dev/icons?i=react) ![Tailwind](https://skillicons.dev/icons?i=tailwind)
+![Frontend](https://skillicons.dev/icons?i=html,css,react,tailwind)
 
 **Backend & Databases**
 
-![Node.js](https://skillicons.dev/icons?i=nodejs) ![Express](https://skillicons.dev/icons?i=express) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![MongoDB](https://skillicons.dev/icons?i=mongodb)
+![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb)
 
 **Tools & Platforms**
 
-![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![VS Code](https://skillicons.dev/icons?i=vscode) ![Figma](https://skillicons.dev/icons?i=figma) ![Postman](https://skillicons.dev/icons?i=postman)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,postman)
 
 ---
 
-### 🚧 Currently Working On
+### 🚀 What I'm Exploring
 
-- Strengthening programming fundamentals with Java.
-- Building practical web and application projects.
-- Exploring backend development and databases.
-- Understanding software beyond just writing code.
+- Writing better, cleaner and more efficient code.
+- Building full-stack applications.
+- Understanding backend architecture and database design.
+- Turning ideas into functional products.
 
 ---
 
+### 💡 Beyond the Code
 
-### 📊 GitHub Stats
+I believe the best way to learn technology is to build with it, break things, debug them, and understand why they work.
 
-<div align="center">
+I'm more interested in creating something useful than just adding another technology to my list.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ACTUAL_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ACTUAL_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
 ---
 
-### 🤝 Connect With Me
+### 🌐 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyanand-t-a64786325/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyanand-t-a64786325/)
 
 ---
 
 <p align="center">
-  <i>Learning by doing. Improving with every build.</i>
+  <b>Think. Build. Break. Understand. Repeat.</b>
 </p>
