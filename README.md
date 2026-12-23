@@ -24,7 +24,7 @@ I'm an IT student interested in software development, technology, and creating t
 
 **Backend & Databases**
 
-![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,firebase,supabase)
+![Backend](https://skillicons.dev/icons?i=nodejs,postgres,firebase,supabase)
 
 **Development & IDEs**
 
@@ -32,19 +32,11 @@ I'm an IT student interested in software development, technology, and creating t
 
 **Design & Prototyping**
 
-![Design](https://skillicons.dev/icons?i=figma,canva)
+![Design](https://skillicons.dev/icons?i=figma)
 
-**Cloud & Deployment**
+**Productivity**
 
-![Cloud](https://skillicons.dev/icons?i=vercel,railway)
-
-**AI & Machine Learning**
-
-![AI](https://skillicons.dev/icons?i=huggingface)
-
-**Automation & Productivity**
-
-![Automation](https://skillicons.dev/icons?i=notion,jira)
+![Automation](https://skillicons.dev/icons?i=notion)
 
 ---
 
