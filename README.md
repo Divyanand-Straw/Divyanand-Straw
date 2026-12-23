@@ -2,13 +2,13 @@
 
 ### I like understanding how things work — then building them myself.
 
-I'm an IT student interested in software development, technology, and creating things that solve real problems. I enjoy experimenting, exploring new tools, and learning through hands-on projects.
+I'm an IT student interested in software development, technology, and building practical solutions. I enjoy working across different parts of an application, experimenting with tools, and understanding how individual components come together to form a working product.
 
 - 🔭 Building web applications and exploring software development.
-- 💻 Working with Java, JavaScript, TypeScript and modern web technologies.
-- ⚙️ Interested in backend systems, databases and application development.
-- 🧩 I enjoy debugging, experimenting and figuring out what's happening behind the scenes.
-- 🌱 Always learning something new and putting it into practice.
+- 💻 Working with Java, Python, TypeScript, Dart and modern web technologies.
+- ⚙️ Exploring backend systems, APIs, databases and application workflows.
+- 🧩 Interested in debugging, integration and solving development challenges.
+- 🌱 Learning through hands-on projects and continuous experimentation.
 
 ---
 
@@ -16,7 +16,7 @@ I'm an IT student interested in software development, technology, and creating t
 
 **Languages**
 
-![Java](https://skillicons.dev/icons?i=java,python,typescript,dart)
+![Languages](https://skillicons.dev/icons?i=java,python,typescript,dart)
 
 **Frontend**
 
@@ -28,33 +28,36 @@ I'm an IT student interested in software development, technology, and creating t
 
 **Development & IDEs**
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,idea,androidstudio)
+![Development Tools](https://skillicons.dev/icons?i=git,github,vscode,idea,androidstudio,jupyter)
 
 **Design & Prototyping**
 
 ![Design](https://skillicons.dev/icons?i=figma)
 
-**Productivity**
+**Productivity & Collaboration**
 
-![Automation](https://skillicons.dev/icons?i=notion)
-
----
-
-### 🚀 What I'm Exploring
-
-- 🔍 **Beyond the Interface** — Understanding what happens behind every click, request and database query.
-- 🏗️ **Building Real Products** — Developing applications that solve actual problems, not just tutorial exercises.
-- ⚙️ **Under the Hood** — Exploring APIs, backend architecture, database design and system workflows.
-- 🧪 **Breaking to Understand** — Experimenting, debugging and learning why things fail before figuring out how to fix them.
-- 🤖 **What's Next** — Exploring AI-powered applications and ways to make software smarter and more useful.
+![Productivity](https://skillicons.dev/icons?i=notion)
 
 ---
 
-### 💡 Beyond the Code
+### 🚀 Development Focus
 
-I believe the best way to learn technology is to build with it, break things, debug them, and understand why they work.
+- **Application Development** — Building web and mobile applications, connecting frontend interfaces with backend services and databases.
+- **Backend & API Integration** — Working with server-side logic, REST APIs, authentication and communication between application components.
+- **Database Design** — Exploring data modelling, relational databases, queries and application data management.
+- **AI-Powered Applications** — Experimenting with LLM integrations, RAG workflows and practical AI features.
+- **Deployment & Integration** — Working with Git, version control, environment configuration and deploying applications across platforms.
+- **Debugging & Problem Solving** — Investigating errors, tracing application behaviour and understanding the root cause before implementing fixes.
 
-I'm more interested in creating something useful than just adding another technology to my list.
+---
+
+### 💡 How I Approach Development
+
+- Understand the problem before choosing the technology.
+- Break complex requirements into smaller components.
+- Build, test and integrate features step by step.
+- Debug issues instead of working around them.
+- Focus on functionality, maintainability and practical outcomes.
 
 ---
 
@@ -65,5 +68,5 @@ I'm more interested in creating something useful than just adding another techno
 ---
 
 <p align="center">
-  <b>Think. Build. Break. Understand. Repeat.</b>
+  <b>Think. Build. Break. Understand. Improve.</b>
 </p>
