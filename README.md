@@ -16,7 +16,7 @@ I'm an IT student interested in software development, technology, and creating t
 
 **Languages**
 
-![Java](https://skillicons.dev/icons?i=java,javascript,typescript)
+![Java](https://skillicons.dev/icons?i=java,python,typescript,dart)
 
 **Frontend**
 
