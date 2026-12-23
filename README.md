@@ -26,9 +26,33 @@ I'm an IT student interested in software development, technology, and creating t
 
 ![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb)
 
-**Tools & Platforms**
+**Development & IDEs**
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,postman)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,idea,androidstudio)
+
+**API Development & Testing**
+
+![API Tools](https://skillicons.dev/icons?i=postman,swagger)
+
+**Design & Prototyping**
+
+![Design](https://skillicons.dev/icons?i=figma,ps,canva)
+
+**Cloud & Deployment**
+
+![Cloud](https://skillicons.dev/icons?i=aws,docker,vercel,railway,linux)
+
+**Databases & Backend Services**
+
+![Backend](https://skillicons.dev/icons?i=postgres,mongodb,firebase,supabase)
+
+**AI & Machine Learning**
+
+![AI](https://skillicons.dev/icons?i=python,huggingface)
+
+**Automation & Productivity**
+
+![Automation](https://skillicons.dev/icons?i=n8n,notion,jira)
 
 ---
 
