@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hey, I'm Divyanand 👋
 
-<!--
-**Divyanand-Straw/Divyanand-Straw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Curious by nature. Developer by practice.
 
-Here are some ideas to get you started:
+I'm an IT student who enjoys building things, exploring how technology works, and turning ideas into practical solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Interested in Software Development and Web Technologies.
+- 🛠️ Learning Java and strengthening my programming fundamentals.
+- 🚀 Enjoy building projects, experimenting, and solving real-world problems.
+- 🧠 Always curious about what's happening behind the code.
+- 🎯 Focused on becoming a better developer through consistent practice.
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages**
+
+![Java](https://skillicons.dev/icons?i=java) ![JavaScript](https://skillicons.dev/icons?i=javascript) ![TypeScript](https://skillicons.dev/icons?i=typescript)
+
+**Frontend Development**
+
+![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css) ![React](https://skillicons.dev/icons?i=react) ![Tailwind](https://skillicons.dev/icons?i=tailwind)
+
+**Backend & Databases**
+
+![Node.js](https://skillicons.dev/icons?i=nodejs) ![Express](https://skillicons.dev/icons?i=express) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![MongoDB](https://skillicons.dev/icons?i=mongodb)
+
+**Tools & Platforms**
+
+![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![VS Code](https://skillicons.dev/icons?i=vscode) ![Figma](https://skillicons.dev/icons?i=figma) ![Postman](https://skillicons.dev/icons?i=postman)
+
+---
+
+### 🚧 Currently Working On
+
+- Strengthening programming fundamentals with Java.
+- Building practical web and application projects.
+- Exploring backend development and databases.
+- Understanding software beyond just writing code.
+
+---
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyanand-t-a64786325/)
+
+---
+
+<p align="center">
+  <i>Learning by doing. Improving with every build.</i>
+</p>
